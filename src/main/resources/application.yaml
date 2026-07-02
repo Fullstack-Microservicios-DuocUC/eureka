@@ -1,5 +1,5 @@
 server:
-  port: ${PORT:8761} # <-- CAMBIO CLAVE: Leerá el puerto de Render, o usará 8761 si estás en local.
+  port: ${PORT:8761} 
 spring:
   application:
     name: eureka-server
